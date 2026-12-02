@@ -16,4 +16,4 @@
 
 ---
 
-*Building deliberately — quality over quantity.*
+*Building deliberately - quality over quantity.*
