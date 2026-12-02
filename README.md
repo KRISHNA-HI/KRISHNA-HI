@@ -2,12 +2,6 @@
 
 `BBA Student` · `AI, Agents & Automation`
 
----
-
-#### About
-- Business student exploring the intersection of **AI, autonomous agents, and workflow automation**
-- Focused on turning ideas into clean, practical software
-- Shifting from experiments to **fewer, better-crafted projects**
 
 ---
 
