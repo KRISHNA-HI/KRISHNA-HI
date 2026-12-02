@@ -1,16 +1,25 @@
-## Hi there 👋
+### Krishna Pathak
 
-<!--
-**KRISHNA-HI/KRISHNA-HI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+`BBA Student` · `AI, Agents & Automation`
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### About
+- Business student exploring the intersection of **AI, autonomous agents, and workflow automation**
+- Focused on turning ideas into clean, practical software
+- Shifting from experiments to **fewer, better-crafted projects**
+
+---
+
+#### Focus & Stack
+
+![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=E6EDF3)
+![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=E6EDF3)
+![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E6EDF3)
+![AI Agents](https://img.shields.io/badge/AI_Agents-21262D?style=flat-square&logo=openai&logoColor=E6EDF3)
+![Automation](https://img.shields.io/badge/Automation-21262D?style=flat-square&logo=githubactions&logoColor=E6EDF3)
+![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=E6EDF3)
+
+---
+
+*Building deliberately — quality over quantity.*
